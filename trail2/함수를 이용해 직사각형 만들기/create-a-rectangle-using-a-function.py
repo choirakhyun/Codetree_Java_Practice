@@ -1,8 +1,8 @@
 n, m = map(int, input().split())
 
 # Please write your code here.
-def print_num(n, m):
-    for _ in range(n):
-        print("1" * m)
 
-print_num(n, m)
+def print_rectangle(n,m):
+    for i in range(n):
+        print("1" * m)
+print_rectangle(n,m)
