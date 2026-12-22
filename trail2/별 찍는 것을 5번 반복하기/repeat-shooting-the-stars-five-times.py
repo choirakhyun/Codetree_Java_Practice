@@ -1,5 +1,5 @@
 def print_5_stars():
-    print("*" * 10)
+    print("**********")
 
-for _ in range(5):
+for i in range(5):
     print_5_stars()
